@@ -14,6 +14,7 @@ body {
     --bg-primary-color:#0c0c0c;
     --bg-fill-color: #fdfdfc;
     --bg-food-color: #ff3b3b;
+    --bg-modal-color:#35353587;
 
 
     /*--Text Colors */
@@ -51,6 +52,18 @@ main,section{
     height: 100%;
 }
 
+.btn{
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
+
 section{
     padding:var(--space-2xl);
     height: 100%;
@@ -86,6 +99,7 @@ section .infos{
     /* height: 30px;
     width: 30px; */
     border: 1px solid var(--border-primary-color);
+    border-radius: 50%;
 }
 
 .fill{
@@ -94,4 +108,28 @@ section .infos{
 
 .food{
     background-color: var(--bg-food-color);
+}
+
+.modal{
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    background-color: var(--bg-modal-color);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal .start-game,
+.modal .game-over{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.modal .game-over{
+    display: none;
 }
