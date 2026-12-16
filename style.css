@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'helvetica neue';
 }
 html,
 body {
@@ -13,6 +12,8 @@ body {
 :root{
     /*Background Colors */
     --bg-primary-color:#0c0c0c;
+    --bg-fill-color: #fdfdfc;
+    --bg-food-color: #ff3b3b;
 
 
     /*--Text Colors */
@@ -73,6 +74,24 @@ section .infos{
 
 .board{
     border-radius: 1px solid var(--border-radius-sm);
+    border: 1px solid var(--border-primary-color);
     /* background-color: rgb(36, 36, 150); */
     flex-grow:1 ;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(50px,1fr));
+    grid-template-rows: repeat(auto-fill, minmax(50px,1fr));
+}
+
+.block{
+    /* height: 30px;
+    width: 30px; */
+    border: 1px solid var(--border-primary-color);
+}
+
+.fill{
+    background-color: var(--bg-fill-color);
+}
+
+.food{
+    background-color: var(--bg-food-color);
 }
