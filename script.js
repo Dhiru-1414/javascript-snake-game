@@ -110,10 +110,6 @@ function render() {
   });
 }
 
-// intervalId = setInterval(() => {
-//   render();
-// }, 300);
-
 
 startButton.addEventListener("click", ()=>{
   modal.style.display = "none"
